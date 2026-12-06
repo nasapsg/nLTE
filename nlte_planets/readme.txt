@@ -21,6 +21,11 @@ The resulting atmosphere can be loaded into the Planetary Spectrum Generator
  BEFORE YOU START
 ===============================================================================
 
+Download the spectroscopy tables and correlated-k tables needed for the solver.
+All the needed spectroscopy is available for download at:
+http://psg.gsfc.nasa.gov/data/linelists/gsfc/nlte_spec.zip
+The 'spec' directory should be available to the solver and configuration genrator
+
 Use a terminal in the solver directory. Keep the supplied files and directory
 structure together. On Windows, a Linux environment such as WSL is recommended.
 You will need:
